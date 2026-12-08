@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "jarred_delight:block/salt_bag",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "jarred_delight:block/salt_bag",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "jarred_delight:block/salt_bag"
+    },
+    "facing=west": {
+      "model": "jarred_delight:block/salt_bag",
+      "y": 90
+    }
+  }
+}

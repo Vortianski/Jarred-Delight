@@ -1,0 +1,40 @@
+{
+  "fluid.jarred_delight.brine": "Розсіл",
+  "fluid.jarred_delight.milk": "Молоко",
+  "fluid.jarred_delight.condensed_milk": "Згущене молоко",
+
+  "block.jarred_delight.jar": "Банка",
+  "block.jarred_delight.salt_block": "Блок солі",
+  "block.jarred_delight.salt_bag": "Мішок солі",
+  "block.jarred_delight.brine": "Розсіл",
+  "block.jarred_delight.milk": "Молоко",
+  "block.jarred_delight.condensed_milk": "Згущене молоко",
+
+  "item.jarred_delight.salt": "Сіль",
+  "item.jarred_delight.brine_bottle": "Пляшка розсолу",
+  "item.jarred_delight.condensed_milk_bottle": "Пляшка згущеного молока",
+  "item.jarred_delight.salo": "Сало",
+  "item.jarred_delight.pickled_tomato": "Маринований помідор",
+  "item.jarred_delight.pickled_cabbage": "Маринована капуста",
+  "item.jarred_delight.pickled_cod": "Маринована тріска",
+  "item.jarred_delight.pickled_salmon": "Маринований лосось",
+  "item.jarred_delight.pickled_melon_slice": "Маринована скибка кавуна",
+  "item.jarred_delight.pickled_carrot": "Маринована морква",
+  "item.jarred_delight.pickled_onion": "Маринована цибуля",
+  "item.jarred_delight.pickled_beetroot": "Маринований буряк",
+
+  "jarred_delight.tooltip.brine_bottle": "Знімає ефект отруєння",
+  "tooltip.jarred_delight.jar.empty": "Порожньо",
+  "tooltip.jarred_delight.jar.fluid_bar": "%s %s/%s mB",
+
+  "emi.category.jarred_delight.jar": "Консервування",
+  "tooltip.jarred_delight.jar_progress": "Обробка: %s%%",
+  "config.jade.plugin_jarred_delight.jar_progress": "Процес консервування",
+  "emi.jarred_delight.jar.time": "%s с",
+  "emi.jarred_delight.jar.fluid.minimum": "Потрібно щонайменше %s mB",
+  "emi.jarred_delight.jar.fluid.exact": "Потрібно %s mB",
+  "emi.jarred_delight.jar.fluid.consumed": "Витрачає %s mB",
+  "emi.jarred_delight.jar.fluid.not_consumed": "Не витрачається",
+  "emi.jarred_delight.jar.fluid.remaining": "Залишається %s mB",
+  "emi.jarred_delight.jar.fluid.minimum_remaining": "Залишається щонайменше %s mB"
+}

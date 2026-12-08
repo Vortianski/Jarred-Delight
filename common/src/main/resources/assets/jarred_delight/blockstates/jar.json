@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "jarred_delight:block/jar"
+      }
+    },
+    {
+      "when": {
+        "sealed": true
+      },
+      "apply": {
+        "model": "jarred_delight:block/jar_lid"
+      }
+    }
+  ]
+}

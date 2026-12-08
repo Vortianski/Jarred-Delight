@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "jarred_delight:block/salt_bag_bottom",
+    "east": "jarred_delight:block/salt_bag_left",
+    "north": "jarred_delight:block/salt_bag_front",
+    "particle": "jarred_delight:block/salt_bag_bottom",
+    "south": "jarred_delight:block/salt_bag_front",
+    "up": "jarred_delight:block/salt_bag_top",
+    "west": "jarred_delight:block/salt_bag_right"
+  }
+}

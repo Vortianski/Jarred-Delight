@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "jarred_delight"
+version = "${version}"
+displayName = "Jarred Delight"
+authors = "Vortianski"
+description = '''
+A Farmer's Delight addon that introduces food preservation through jars, pickling, salting, and new culinary ingredients
+'''
+logoFile = "logo.png"
+
+[[dependencies.jarred_delight]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jarred_delight]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jarred_delight]]
+modId = "farmersdelight"
+type = "required"
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "jarred_delight.mixins.json"

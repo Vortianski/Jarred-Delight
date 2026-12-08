@@ -1,0 +1,17 @@
+{
+  "type": "jarred_delight:jar",
+  "input_fluid": {},
+  "input_items": [
+    { "item": "minecraft:porkchop" },
+    { "item": "minecraft:porkchop" },
+    { "item": "minecraft:porkchop" },
+    { "item": "jarred_delight:salt" },
+    { "item": "jarred_delight:salt" }
+  ],
+  "ticks": 6000,
+  "output_items": [
+    { "id": "jarred_delight:salo", "count": 1 },
+    { "id": "jarred_delight:salo", "count": 1 },
+    { "id": "jarred_delight:salo", "count": 1 }
+  ]
+}

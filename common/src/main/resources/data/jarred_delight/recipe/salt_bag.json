@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "jarred_delight:salt"
+    }
+  },
+  "result": {
+    "id": "jarred_delight:salt_bag"
+  }
+}

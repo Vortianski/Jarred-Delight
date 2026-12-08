@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jarred_delight",
+  "version": "${version}",
+  "name": "Jarred Delight",
+  "description": "A Farmer's Delight addon that introduces food preservation through jars, pickling, salting, and new culinary ingredients",
+  "authors": [
+    "Vortianski"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xox.labvorty.jarred_delight.fabric.JarredDelightModFabric"
+    ],
+    "client": [
+      "xox.labvorty.jarred_delight.fabric.client.JarredDelightModFabricClient"
+    ],
+    "jade": [
+      "xox.labvorty.jarred_delight.fabric.compat.jade.JarredDelightJadePlugin"
+    ],
+    "emi": [
+      "xox.labvorty.jarred_delight.fabric.compat.emi.JarredDelightEmiPlugin"
+    ]
+  },
+  "mixins": [
+    "jarred_delight.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "farmersdelight": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

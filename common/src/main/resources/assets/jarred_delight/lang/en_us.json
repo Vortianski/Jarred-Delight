@@ -1,0 +1,40 @@
+{
+  "fluid.jarred_delight.brine": "Brine",
+  "fluid.jarred_delight.milk": "Milk",
+  "fluid.jarred_delight.condensed_milk": "Condensed Milk",
+
+  "block.jarred_delight.jar": "Jar",
+  "block.jarred_delight.salt_block": "Salt Block",
+  "block.jarred_delight.salt_bag": "Salt Bag",
+  "block.jarred_delight.brine": "Brine",
+  "block.jarred_delight.milk": "Milk",
+  "block.jarred_delight.condensed_milk": "Condensed Milk",
+
+  "item.jarred_delight.salt": "Salt",
+  "item.jarred_delight.brine_bottle": "Brine Bottle",
+  "item.jarred_delight.condensed_milk_bottle": "Condensed Milk Bottle",
+  "item.jarred_delight.salo": "Salo",
+  "item.jarred_delight.pickled_tomato": "Pickled Tomato",
+  "item.jarred_delight.pickled_cabbage": "Pickled Cabbage",
+  "item.jarred_delight.pickled_cod": "Pickled Cod",
+  "item.jarred_delight.pickled_salmon": "Pickled Salmon",
+  "item.jarred_delight.pickled_melon_slice": "Pickled Melon Slice",
+  "item.jarred_delight.pickled_carrot": "Pickled Carrot",
+  "item.jarred_delight.pickled_onion": "Pickled Onion",
+  "item.jarred_delight.pickled_beetroot": "Pickled Beetroot",
+
+  "jarred_delight.tooltip.brine_bottle": "Clears Poison",
+  "tooltip.jarred_delight.jar.empty": "Empty",
+  "tooltip.jarred_delight.jar.fluid_bar": "%s %s/%s mB",
+
+  "emi.category.jarred_delight.jar": "Jar Preserving",
+  "tooltip.jarred_delight.jar_progress": "Processing: %s%%",
+  "config.jade.plugin_jarred_delight.jar_progress": "Jar Processing Progress",
+  "emi.jarred_delight.jar.time": "%s s",
+  "emi.jarred_delight.jar.fluid.minimum": "Requires at least %s mB",
+  "emi.jarred_delight.jar.fluid.exact": "Requires exactly %s mB",
+  "emi.jarred_delight.jar.fluid.consumed": "Consumes %s mB",
+  "emi.jarred_delight.jar.fluid.not_consumed": "Not consumed",
+  "emi.jarred_delight.jar.fluid.remaining": "Returns %s mB",
+  "emi.jarred_delight.jar.fluid.minimum_remaining": "Returns at least %s mB"
+}

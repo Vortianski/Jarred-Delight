@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "jarred_delight:salt_bag"
+    }
+  ],
+  "result": {
+    "id": "jarred_delight:salt",
+    "count": 9
+  }
+}

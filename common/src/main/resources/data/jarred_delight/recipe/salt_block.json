@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "jarred_delight:salt"
+    }
+  },
+  "result": {
+    "id": "jarred_delight:salt_block"
+  }
+}

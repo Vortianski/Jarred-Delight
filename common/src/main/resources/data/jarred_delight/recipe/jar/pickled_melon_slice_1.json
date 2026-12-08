@@ -1,0 +1,16 @@
+{
+  "type": "jarred_delight:jar",
+  "input_fluid": {
+    "fluid": "jarred_delight:brine",
+    "amount": 200,
+    "minimum": true,
+    "consume": 200
+  },
+  "input_items": [
+    { "item": "minecraft:melon_slice" }
+  ],
+  "ticks": 2400,
+  "output_items": [
+    { "id": "jarred_delight:pickled_melon_slice", "count": 1 }
+  ]
+}

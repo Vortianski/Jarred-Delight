@@ -1,0 +1,14 @@
+{
+  "type": "jarred_delight:jar",
+  "input_fluid": {
+    "fluid": "minecraft:water",
+    "amount": 1000
+  },
+  "input_items": [
+    { "item": "jarred_delight:salt" },
+    { "item": "jarred_delight:salt" }
+  ],
+  "ticks": 200,
+  "output_fluid": "jarred_delight:brine",
+  "output_fluid_amount": 1000
+}

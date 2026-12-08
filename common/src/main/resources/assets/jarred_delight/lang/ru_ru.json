@@ -1,0 +1,40 @@
+{
+  "fluid.jarred_delight.brine": "Рассол",
+  "fluid.jarred_delight.milk": "Молоко",
+  "fluid.jarred_delight.condensed_milk": "Сгущённое Молоко",
+
+  "block.jarred_delight.jar": "Банка",
+  "block.jarred_delight.salt_block": "Блок Соли",
+  "block.jarred_delight.salt_bag": "Мешок Соли",
+  "block.jarred_delight.brine": "Рассол",
+  "block.jarred_delight.milk": "Молоко",
+  "block.jarred_delight.condensed_milk": "Сгущённое молоко",
+
+  "item.jarred_delight.salt": "Соль",
+  "item.jarred_delight.brine_bottle": "Бутылка рассола",
+  "item.jarred_delight.condensed_milk_bottle": "Бутылка сгущённого молока",
+  "item.jarred_delight.salo": "Сало",
+  "item.jarred_delight.pickled_tomato": "Маринованный томат",
+  "item.jarred_delight.pickled_cabbage": "Маринованная капуста",
+  "item.jarred_delight.pickled_cod": "Маринованная треска",
+  "item.jarred_delight.pickled_salmon": "Маринованный лосось",
+  "item.jarred_delight.pickled_melon_slice": "Маринованный ломтик арбуза",
+  "item.jarred_delight.pickled_carrot": "Маринованная морковь",
+  "item.jarred_delight.pickled_onion": "Маринованный лук",
+  "item.jarred_delight.pickled_beetroot": "Маринованная свекла",
+
+  "jarred_delight.tooltip.brine_bottle": "Очищает от отравления",
+  "tooltip.jarred_delight.jar.empty": "Пусто",
+  "tooltip.jarred_delight.jar.fluid_bar": "%s %s/%s mB",
+
+  "emi.category.jarred_delight.jar": "Консервирование",
+  "tooltip.jarred_delight.jar_progress": "Обработка: %s%%",
+  "config.jade.plugin_jarred_delight.jar_progress": "Процесс консервации",
+  "emi.jarred_delight.jar.time": "%s с",
+  "emi.jarred_delight.jar.fluid.minimum": "Требуется как минимум %s mB",
+  "emi.jarred_delight.jar.fluid.exact": "Требуется %s mB",
+  "emi.jarred_delight.jar.fluid.consumed": "Использует %s mB",
+  "emi.jarred_delight.jar.fluid.not_consumed": "Не используется",
+  "emi.jarred_delight.jar.fluid.remaining": "Остаётся %s mB",
+  "emi.jarred_delight.jar.fluid.minimum_remaining": "Оставляет как минимум %s mB"
+}

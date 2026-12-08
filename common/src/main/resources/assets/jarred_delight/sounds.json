@@ -1,0 +1,14 @@
+{
+  "jar.close": {
+    "subtitle": "subtitles.jarred_delight.jar_close",
+    "sounds": [
+      "jarred_delight:jar_close"
+    ]
+  },
+  "jar.open": {
+    "subtitle": "subtitles.jarred_delight.jar_open",
+    "sounds": [
+      "jarred_delight:jar_open"
+    ]
+  }
+}

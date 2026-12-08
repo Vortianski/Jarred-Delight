@@ -1,0 +1,24 @@
+{
+  "type": "jarred_delight:jar",
+  "input_fluid": {
+    "fluid": "jarred_delight:brine",
+    "amount": 1000,
+    "minimum": true,
+    "consume": 1000
+  },
+  "input_items": [
+    { "item": "minecraft:carrot" },
+    { "item": "minecraft:carrot" },
+    { "item": "minecraft:carrot" },
+    { "item": "minecraft:carrot" },
+    { "item": "minecraft:carrot" }
+  ],
+  "ticks": 2400,
+  "output_items": [
+    { "id": "jarred_delight:pickled_carrot", "count": 1 },
+    { "id": "jarred_delight:pickled_carrot", "count": 1 },
+    { "id": "jarred_delight:pickled_carrot", "count": 1 },
+    { "id": "jarred_delight:pickled_carrot", "count": 1 },
+    { "id": "jarred_delight:pickled_carrot", "count": 1 }
+  ]
+}

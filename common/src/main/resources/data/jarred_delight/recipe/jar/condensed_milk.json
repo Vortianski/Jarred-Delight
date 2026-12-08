@@ -1,0 +1,17 @@
+{
+  "type": "jarred_delight:jar",
+  "input_fluid": {
+    "fluid": "#c:milk",
+    "amount": 1000
+  },
+  "input_items": [
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:sugar" }
+  ],
+  "ticks": 200,
+  "output_fluid": "jarred_delight:condensed_milk",
+  "output_fluid_amount": 1000
+}

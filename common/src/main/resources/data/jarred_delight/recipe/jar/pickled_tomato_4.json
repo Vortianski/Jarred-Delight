@@ -1,0 +1,22 @@
+{
+  "type": "jarred_delight:jar",
+  "input_fluid": {
+    "fluid": "jarred_delight:brine",
+    "amount": 800,
+    "minimum": true,
+    "consume": 800
+  },
+  "input_items": [
+    { "item": "farmersdelight:tomato" },
+    { "item": "farmersdelight:tomato" },
+    { "item": "farmersdelight:tomato" },
+    { "item": "farmersdelight:tomato" }
+  ],
+  "ticks": 2400,
+  "output_items": [
+    { "id": "jarred_delight:pickled_tomato", "count": 1 },
+    { "id": "jarred_delight:pickled_tomato", "count": 1 },
+    { "id": "jarred_delight:pickled_tomato", "count": 1 },
+    { "id": "jarred_delight:pickled_tomato", "count": 1 }
+  ]
+}

@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
-#issueTrackerURL = ""
+issueTrackerURL = "https://github.com/Vortianski/Jarred-Delight/issues"
 license = "MIT"
 
 [[mods]]
